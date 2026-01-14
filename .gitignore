@@ -1,0 +1,8 @@
+.env
+
+groups.json
+config.json
+
+# Build binary
+removable-bot
+.DS_Store
